@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure File Access</title>
+</head>
+<body>
+
+<h2>Enter Password</h2>
+
+<input type="password" id="password">
+<button onclick="checkPassword()">Submit</button>
+
+<script>
+function checkPassword() {
+    let password = document.getElementById("password").value;
+
+    if(password === "Cyber123") {
+        window.location.href = "secret.html";
+    }
+    else {
+        alert("Wrong Password! File Deleted.");
+        document.body.innerHTML = "<h1>File Deleted</h1>";
+    }
+}
+</script>
+
+</body>
+</html>
